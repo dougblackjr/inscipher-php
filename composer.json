@@ -1,0 +1,32 @@
+{
+  "name": "triplenerdscore/inscipher-api-php",
+  "description": "PSR-18 PHP client for the InsCipher API (Transactions, Tax Calculator, Diligent Forms, Documents).",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "tripleNERDscore",
+      "email": "hello@triplenerdscore.com"
+    }
+  ],
+  "require": {
+    "php": "^8.1",
+    "psr/http-client": "^1.0",
+    "psr/http-message": "^2.0",
+    "psr/log": "^3.0",
+    "php-http/discovery": "^1.19",
+    "nyholm/psr7": "^1.8"
+  },
+  "autoload": {
+    "psr-4": {
+      "Tns\\Inscipher\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tns\\Inscipher\\Tests\\": "tests/"
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
